@@ -17,6 +17,9 @@ dependencies:
   audioplayers: ^6.0.0
   shared_preferences: ^2.2.3
   flutter_animate: ^4.5.0
+  url_launcher: ^6.3.3
+  font_awesome_flutter: ^11.0.0
+  flutter_native_splash: ^2.4.8
 
 dev_dependencies:
   flutter_test:
@@ -34,3 +37,16 @@ flutter:
   uses-material-design: true
   assets:
     - assets/sounds/
+    - assets/my_pic.png
+
+flutter_native_splash:
+  # Choose a solid color (Hex code). This matches your app's blue gradient.
+  color: "#FCF8F2"
+  image : "assets/splash_logo.png"
+  # Optional: Put your game logo or the 🤔 emoji image in the center
+  # image: "assets/splash_logo.png"
+  
+  android_12:
+    # If you want to support Android 12's new splash screen system
+    color: "#FCF8F2"
+    image : "assets/splash_logo.png"
