@@ -20,6 +20,7 @@ dependencies:
   url_launcher: ^6.3.3
   font_awesome_flutter: ^11.0.0
   flutter_native_splash: ^2.4.8
+  flutter_github_release_apk_updater: any
 
 dev_dependencies:
   flutter_test:
