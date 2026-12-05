@@ -1,17 +1,21 @@
-# khaminha
+# خمّنها (Khaminha) 🎮
 
-A new Flutter project.
+لعبة تجمعات عربية ممتعة تُلعب على هاتف واحد. تعتمد على التخمين وطرح الأسئلة.
 
-## Getting Started
+## 📱 كيف تلعب؟
+1. أدخل أسماء اللاعبين.
+2. اختر الفئة (فواكه، حيوانات، أماكن، أغراض، أو فئة مخصصة).
+3. سيقوم التطبيق باختيار لاعب عشوائياً (بشكل عادل بحيث يلعب الجميع).
+4. يغمض اللاعب المختار عينيه، ويظهر العنصر السري لباقي اللاعبين.
+5. يبدأ اللاعب بطرح أسئلة (نعم/لا) ليخمن العنصر.
+6. نظام النقاط: 50 نقطة من المحاولة الأولى، 15 نقطة من الثانية أو الثالثة.
 
-This project is a starting point for a Flutter application.
+## ✨ المميزات
+- نظام نقاط عادل وتوزيع متساوٍ للأدوار.
+- مؤقت مخصص لكل دور.
+- فئة "مخصصة" تتيح للاعبين إضافة عناصرهم الخاصة بسرية تامة.
+- سجل للحفلات السابقة وقائمة بأفضل اللاعبين.
+- تصميم عصري باللغة العربية مع تأثيرات صوتية وبصرية.
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🚀 التثبيت
+يمكنك تحميل أحدث إصدار من [هنا](رابط_الـ_Releases_الخاص_بك).
